@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.uv/
+dist/
+build/
+
+# Tooling caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.pyright/
+
+# Secrets / local config — never commit (env-doctor's whole domain)
+.env
+.env.*
+!.env.example
+# Test fixture .env files are intentionally committed (not real secrets)
+!tests/fixtures/**/.env
+!tests/fixtures/**/.env.*
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

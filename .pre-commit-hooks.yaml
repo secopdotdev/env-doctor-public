@@ -1,0 +1,6 @@
+- id: env-doctor
+  name: env-doctor — audit .env drift
+  language: python
+  entry: env-doctor
+  pass_filenames: false
+  always_run: true
